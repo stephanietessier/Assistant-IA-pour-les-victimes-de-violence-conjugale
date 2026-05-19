@@ -1,0 +1,7 @@
+nom,type,ville,telephone,site_web,disponible_24_7,langues,description
+Maison Solidaire — refuge d'urgence,hébergement,Montréal,514-000-1111,https://exemple.org/refuge,oui,"français, anglais",Hébergement temporaire et accompagnement confidentiel.
+Ligne Écoute Sécurité,écoute et crise,Québec,418-000-2222,https://exemple.org/ecoute,oui,français,"Écoute confidentielle, plan de sécurité et orientation."
+Clinique Juridique Communautaire,juridique,Laval,450-000-3333,https://exemple.org/juridique,non,"français, anglais, espagnol","Information juridique générale sur logement, garde, protection et droits."
+Centre Enfants & Familles,famille,Longueuil,450-000-4444,https://exemple.org/famille,non,"français, anglais","Soutien aux parents, enfants exposés à la violence, accompagnement psychosocial."
+Service Transport Sécuritaire,transport,Montréal,514-000-5555,https://exemple.org/transport,oui,"français, anglais",Aide fictive pour déplacement vers un lieu sûr.
+Banque Alimentaire Dignité,nourriture,Montréal,514-000-6666,https://exemple.org/alimentation,non,français,"Paniers alimentaires, produits d'hygiène et références sociales."
